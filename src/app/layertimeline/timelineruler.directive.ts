@@ -15,9 +15,9 @@ const GRID_INTERVALS_MS = [
 ];
 
 @Directive({
-  selector: '[appTimelineRuler]'
+  selector: '[appLayerTimeline]'
 })
-export class TimelineRulerDirective implements OnInit {
+export class LayerTimelineDirective implements OnInit {
   // TODO: listen to some sort of observable for redraw events?
   @Input() isHeader: boolean | undefined;
   @Input() animation: Animation;
