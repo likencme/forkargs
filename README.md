@@ -1,4 +1,4 @@
-# fun
+# aiskills
 
 [![Build Status][travis-badge]][travis-badge-url]
 [![Coverage Status][coveralls-badge]][coveralls-badge-url]
