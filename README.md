@@ -1,14 +1,14 @@
-# Shape Shifter
+# lantuui
 
 [![Build Status][travis-badge]][travis-badge-url]
 [![Coverage Status][coveralls-badge]][coveralls-badge-url]
-[![GitHub Stats](https://img.shields.io/badge/github-stats-ff5500.svg)](http://githubstats.com/alexjlockwood/ShapeShifter)
+[![GitHub Stats](https://img.shields.io/badge/github-stats-ff5500.svg)](http://githubstats.com/alexjlockwood/lantuui)
 
-**[Go to live version](https://shapeshifter.design)** or **[ask a question on Slack](https://join.slack.com/t/shapeshifterdesign/shared_invite/enQtNDAwODY5NjI2NTE4LTAyZTE3ZmYxNGUxMmViY2UwNDJjZWYyYzhhNTQzYmVkYmVmNTA0NmEyY2MwMmFiOTllODI5YzZmNDQwOTE1MGU)**
+**[Go to live version](https://lantuui.design)** or **[ask a question on Slack](https://join.slack.com/t/lantuuidesign/shared_invite/enQtNDAwODY5NjI2NTE4LTAyZTE3ZmYxNGUxMmViY2UwNDJjZWYyYzhhNTQzYmVkYmVmNTA0NmEyY2MwMmFiOTllODI5YzZmNDQwOTE1MGU)**
 
 -----
 
-[Shape Shifter](https://alexjlockwood.github.io/ShapeShifter/) is a web-app that simplifies
+[Shape Shifter](https://alexjlockwood.github.io/lantuui/) is a web-app that simplifies
 the creation of [icon animations][adp-icon-animations] for Android, iOS, and the web.
 
 This tool currently exports to standalone SVGs, SVG spritesheets,
@@ -26,16 +26,16 @@ Support us with either a one time donation or a monthly donation and help us
 continue our activities. Funds will go towards hiring new developers to work
 on awesome features! We'll display your logo below with a link to your site.
 
-<a href="https://opencollective.com/shapeshifter#backers" target="_blank"><img src="https://opencollective.com/shapeshifter/backers.svg?width=890"></a>
+<a href="https://opencollective.com/lantuui#backers" target="_blank"><img src="https://opencollective.com/lantuui/backers.svg?width=890"></a>
 
-🙏 [Become a backer](https://opencollective.com/shapeshifter#backer) 🙏
+🙏 [Become a backer](https://opencollective.com/lantuui#backer) 🙏
 
 ## Sponsors
 
 Is your company using Shape Shifter? Ask your manager to support us!
 We'll display your logo below with a link to your site.
 
-🙏 [Become a sponsor](https://opencollective.com/shapeshifter#sponsor) 🙏
+🙏 [Become a sponsor](https://opencollective.com/lantuui#sponsor) 🙏
 
 ## Examples
 
@@ -94,19 +94,19 @@ Pretty much all of the graphics in this app are powered by bezier curve approxim
 I learned most of what I needed to know from this excellent [primer on bezier curves][primer-on-bezier-curves]
 (especially sections 9 and 33, which explain how to split and project points onto bezier
 curves without altering their original appearance). Most of the interesting SVG-related code
-is located under [`src/app/model/paths`](https://github.com/alexjlockwood/ShapeShifter/tree/master/src/app/model/paths).
+is located under [`src/app/model/paths`](https://github.com/alexjlockwood/lantuui/tree/master/src/app/model/paths).
 
 Auto fix is powered by an adaptation of the [Needleman-Wunsch algorithm][Needleman-Wunsch],
 which is used in bioinformatics to align protein or nucleotide sequences. Instead of
 aligning DNA base-pairs, Shape Shifter aligns the individual SVG commands that make up
 each path instead. You can view the current implementation of the algorithm in the
-[`AutoAwesome.ts`](https://github.com/alexjlockwood/ShapeShifter/blob/master/src/app/scripts/algorithms/AutoAwesome.ts) file.
+[`AutoAwesome.ts`](https://github.com/alexjlockwood/lantuui/blob/master/src/app/scripts/algorithms/AutoAwesome.ts) file.
 
 ## Bug reports & feature requests
 
 Let me know if you encounter any issues with the app (attach SVG files and/or
 screenshots if you can). Before you do, take a look at the list of known issues
-[here](https://github.com/alexjlockwood/ShapeShifter/issues) and leave a comment
+[here](https://github.com/alexjlockwood/lantuui/issues) and leave a comment
 on the existing bugs you want to see fixed in a future release!
 
 I am open to pretty much any feature request, so don't be afraid to ask!
@@ -136,7 +136,7 @@ If you want to contribute, you can build and serve the web app locally as follow
 Huge thanks to [Nick Butcher][nick-butcher-twitter], [Roman Nurik][roman-nurik-twitter],
 and [Steph Yim][steph-yim-website] for all of their help during the early stages of this project!
 
-  [report-feature-request]: https://github.com/alexjlockwood/ShapeShifter/issues/new
+  [report-feature-request]: https://github.com/alexjlockwood/lantuui/issues/new
   [adp-icon-animations]: http://www.androiddesignpatterns.com/2016/11/introduction-to-icon-animation-techniques.html
   [adp-path-morphing]: http://www.androiddesignpatterns.com/2016/11/introduction-to-icon-animation-techniques.html#morphing-paths
   [sketch]: https://www.sketchapp.com/
@@ -146,11 +146,11 @@ and [Steph Yim][steph-yim-website] for all of their help during the early stages
   [nick-butcher-twitter]: https://twitter.com/crafty
   [roman-nurik-twitter]: https://twitter.com/romannurik
   [steph-yim-website]: http://stephanieyim.com
-  [travis-badge]: https://travis-ci.org/alexjlockwood/ShapeShifter.svg?branch=master
-  [travis-badge-url]: https://travis-ci.org/alexjlockwood/ShapeShifter
-  [david-badge]: https://david-dm.org/alexjlockwood/ShapeShifter.svg
-  [david-badge-url]: https://david-dm.org/alexjlockwood/ShapeShifter
-  [david-dev-badge]: https://david-dm.org/alexjlockwood/ShapeShifter/dev-status.svg
-  [david-dev-badge-url]: https://david-dm.org/alexjlockwood/ShapeShifter?type=dev
-  [coveralls-badge]: https://coveralls.io/repos/github/alexjlockwood/ShapeShifter/badge.svg?branch=master
-  [coveralls-badge-url]: https://coveralls.io/github/alexjlockwood/ShapeShifter?branch=master
+  [travis-badge]: https://travis-ci.org/alexjlockwood/lantuui.svg?branch=master
+  [travis-badge-url]: https://travis-ci.org/alexjlockwood/lantuui
+  [david-badge]: https://david-dm.org/alexjlockwood/lantuui.svg
+  [david-badge-url]: https://david-dm.org/alexjlockwood/lantuui
+  [david-dev-badge]: https://david-dm.org/alexjlockwood/lantuui/dev-status.svg
+  [david-dev-badge-url]: https://david-dm.org/alexjlockwood/lantuui?type=dev
+  [coveralls-badge]: https://coveralls.io/repos/github/alexjlockwood/lantuui/badge.svg?branch=master
+  [coveralls-badge-url]: https://coveralls.io/github/alexjlockwood/lantuui?branch=master
